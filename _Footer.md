@@ -1,0 +1,1 @@
+Simon Heims - IT Landscape - 2025
