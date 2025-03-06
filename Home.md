@@ -1,6 +1,7 @@
 # Welkom!
 
 ***
-Welkom op de homepagina van de wiki voor IT Landscape!
+Welkom op de homepagina van de wiki voor IT Landscape! Help jezelf met onderstaande navigatie.
 
-_*Plaat navigatie hier*_
+1. [Bronvermelding](https://github.com/SimonHeims/IT-LANDSCAPES-2025/wiki/Bronvermelding)
+2. [Docker Wiki](https://github.com/SimonHeims/IT-LANDSCAPES-2025/wiki/Docker-WIKI) 
