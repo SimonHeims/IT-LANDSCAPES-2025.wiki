@@ -1,11 +1,11 @@
 # Home
 
-# Inleiding tot Docker
+## Inleiding tot Docker
 
-# Installatie Instructies
+## Installatie Instructies
 
-# Basiscommando's
+## Basiscommando's
 
-# Dockerfile
+## Dockerfile
 
-# Dockercompose
+## Dockercompose
