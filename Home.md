@@ -1,1 +1,6 @@
-Welcome to the IT-LANDSCAPES-2025 wiki!
+# Welkom!
+
+***
+Welkom op de homepagina van de wiki voor IT Landscape!
+
+_*Plaat navigatie hier*_
