@@ -10,11 +10,46 @@ De bedoeling van deze systemen is het maken van een applicatie die later beheerd
 
 Hierbij zullen wij, zoals eerder vermeld, gebruik maken van Drupal. Dit doen we uit persoonlijk nieuwsgierigheid.
 
-## **Stap 1:**
+## **Stap 1:** Terminal klaarzetten
 Open je terminal en zorg dat je in de docker app zit zoals hieronder. Dit wordt gedaan met behulp van het `cd` (Change Directory) commando.
+
 ![image](https://github.com/user-attachments/assets/de4d34dd-f763-4dfd-ac95-231ca57ef444)
 
 
-## **Stap 2:** Voer het volgende commando uit
+## **Stap 2:** Drupal Image downloaden/vinden
+In de onderstaande afbeelding wordt de volgende code gebruikt `docker run --name some-drupal -p 8080:80 -d drupal`.
+* `docker run` = Het maken en uitvoeren van de image
+* `--name DrupalWebsite` = Onze image een naam geven
+* `-p 8080:80` = Port identificatie
+
 ![image](https://github.com/user-attachments/assets/1894ed55-497f-4b2c-a28f-5654cf4ebc2e)
+
+Na dat je dit commando uitvoert zal je port 8080:80 open staan en kan je naar deze link gaan `localhost:8080`. Dit zal je naar de Drupal installatie pagina brengen om je website op te zetten. Deze hoort eruit te zien als volgt.
+
+![image](https://github.com/user-attachments/assets/7c06bca1-fc26-4067-b699-f70c0676027b)
+
+# **Stap 3:** Website opzetten
+Als eerst kan je al beginnen met het selecteren van een taal van jouw voorkeur voor de website.
+
+## **Installatie profiel**
+Wij zullen hiervoor het standaard profiel gebruiken sinds dit komt met de meest voorkomende features die pre-configured komen.
+
+![image](https://github.com/user-attachments/assets/31379627-7a73-4e52-9d06-cfb7abd1f971)
+
+## **Database instellen**
+Bij deze stap zullen het onze database opstellen die we nodig hebben voor website gerelateerde data te bewaren. Ik gebruik hiervoor de standaar naming convenction voor databases en noem mij database _dbDrupal_ aangezien dit mijn enige Drupal gerelateerde database zal zijn. Andere gegevens zoals de databasegebruikersnaam en databasewachtwoord worden automatisch aangevuld op basis van je Docker log-in gegevens.
+
+![image](https://github.com/user-attachments/assets/7020ab73-9484-49d3-a2f6-697bacf4a927)
+***
+
+**NOTE!** De waakzame onder ons zullen gezien hebben dat we de stap _Vereisten controleren_ overgeslagen hebben. Dit komt omdat er op mijn system op het moment van creatie geen problemen waren met het systeem en de controle vlakkeloos liep. _**Dit is niet gegarandeert op ieder systeem!**_
+
+***
+
+
+
+
+
+
+
 
