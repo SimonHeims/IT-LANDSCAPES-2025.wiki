@@ -31,12 +31,12 @@ Na dat je dit commando uitvoert zal je port 8080:80 open staan en kan je naar de
 ## **Stap 3:** Website opzetten
 Als eerst kan je al beginnen met het selecteren van een taal van jouw voorkeur voor de website.
 
-## **Installatie profiel**
+### **Installatie profiel**
 Wij zullen hiervoor het standaard profiel gebruiken sinds dit komt met de meest voorkomende features die pre-configured komen.
 
 ![image](https://github.com/user-attachments/assets/31379627-7a73-4e52-9d06-cfb7abd1f971)
 
-## **Database instellen**
+### **Database instellen**
 Bij deze stap zullen het onze database opstellen die we nodig hebben voor website gerelateerde data te bewaren. Ik gebruik hiervoor de standaar naming convenction voor databases en noem mij database _dbDrupal_ aangezien dit mijn enige Drupal gerelateerde database zal zijn. Andere gegevens zoals de databasegebruikersnaam en databasewachtwoord worden automatisch aangevuld op basis van je Docker log-in gegevens.
 
 ![image](https://github.com/user-attachments/assets/7020ab73-9484-49d3-a2f6-697bacf4a927)
