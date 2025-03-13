@@ -28,7 +28,7 @@ Na dat je dit commando uitvoert zal je port 8080:80 open staan en kan je naar de
 
 ![image](https://github.com/user-attachments/assets/7c06bca1-fc26-4067-b699-f70c0676027b)
 
-# **Stap 3:** Website opzetten
+## **Stap 3:** Website opzetten
 Als eerst kan je al beginnen met het selecteren van een taal van jouw voorkeur voor de website.
 
 ## **Installatie profiel**
