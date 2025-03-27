@@ -8,4 +8,8 @@ MongoDB wordt vooral gekozen wanneer een traditionele SQL-database te gestructur
 
 ![image](https://github.com/user-attachments/assets/c54d6fe4-5cfc-4481-bc90-3396534d25b0)
 
+# Starten van een MongoDb met behulp van Docker
+
+Voor het opstarten van een Mongo database met behulp van docker hebben we een externe software nodig van MonboDb zelf.
+
 
