@@ -10,6 +10,15 @@ MongoDB wordt vooral gekozen wanneer een traditionele SQL-database te gestructur
 
 # Starten van een MongoDb met behulp van Docker
 
-Voor het opstarten van een Mongo database met behulp van docker hebben we een externe software nodig van MonboDb zelf.
+Voor het opstarten van een Mongo database zullen we de officiële image gebruiken van MongoDb. U kunt de link hiervan in de bronvermelding vinden onder de categorie 'Links'. Deze pagina ziet eruit als volgt.
+
+![image](https://github.com/user-attachments/assets/50d511e0-4092-46c5-b508-3593b91c6433)
+
+**Docker pull mongo**: Deze command zullen we dus ook gebruiken. Deze ziet eruit als volgt.
+
+![image](https://github.com/user-attachments/assets/d77fe7aa-3731-4099-8b0c-b59e043930c2)
+
+Na dit kunnen we beginnen met onze image instructies. Deze staan ook op de voorgaande pagina.
+
 
 
