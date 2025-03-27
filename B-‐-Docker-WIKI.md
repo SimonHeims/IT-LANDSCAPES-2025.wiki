@@ -74,5 +74,22 @@ Dit is een handig commando in het geval dat je een commando vergeten bent of je 
 
 
 ## Dockerfile
+Docker kan automatisch images bouwen door instructies van een Dockerfile te lezen. Een dockerfile is een tekstdocument dat alle opdrachten bevat die een gebruiker op de opdrachtregel kan aanroepen om een image te maken.
+
+**VOORBEELD**
+
+In voorafgaande instructies hebben we al enkele keren een dockerfile gebruikt en een varia aan instructies. Deze zal ik dus hergebruiken voor het onderstaande voorbeeld.
+
+**1. docker run --name <container_image> <image_name>**
+* Docker: Dit zorgt ervoor dat we de docker interface gebruiken
+* run: Dit verteld Docker om een nieuwe container te maken en op te starten op basis van een image
+* --name <container_image>: Dit bepaalt de naam van de container
+* <image_name>: Dit is de naam van de image die gebruikt wordt om de container te creëren
+
+![image](https://github.com/user-attachments/assets/055c4c84-4274-47cf-b752-5bc1803f04cf)
+
+
 
 ## Dockercompose
+Docker Compose is een tool voor het definiëren en het uitvoeren van multicontainerapplicaties. Docker Compose vereenvoudigt de controle over de volledige applicatiestack wat het gemakkelijk maakt om services, netwerken en volumes te beheren in één YAML-configuratiebestand.
+
