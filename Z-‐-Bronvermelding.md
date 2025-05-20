@@ -1,5 +1,7 @@
 # Bronvermelding
 
+https://www.redhat.com/en/topics/devops/what-is-ci-cd
+
 ## Tekst
 
 ## Afbeeldingen
