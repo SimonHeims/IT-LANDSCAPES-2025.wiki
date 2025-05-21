@@ -14,7 +14,7 @@ CI automatiseert ontwikkeling en testen, maar **Continues Delivery** (CD) sluit 
 Wat is continue implementatie?
 
 ## Wat zijn de voornaamste voordelen?
-* **Sneller feedback**
+* **Snellere feedback**
 
 Via een pipeline kunnen gebruikers en testers direct feedback geven wat dan weer direct terug komt bij het ontwikkelingsteam om aan te werken.
 
